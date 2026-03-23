@@ -1,6 +1,5 @@
 # Awesome Sites To Test On
 
-> [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) | [![Actions Status](https://github.com/bmayhew/awesome-sites-to-test-on/workflows/Link%20Checker/badge.svg)](https://github.com/bmayhew/awesome-sites-to-test-on/actions)
 
 ![Awesome Sites To Test On](awesomesitestoteston.png)
  
@@ -55,9 +54,6 @@ Worthy sites for security testing
 - [Thinking Tester Contact List](https://thinking-tester-contact-list.herokuapp.com/) - Fresh web app with [API](https://documenter.getpostman.com/view/4012288/TzK2bEa8).
 - [Parking Calculator](https://www.shino.de/parkcalc/) - Application that is simple enough to understand in 5 minutes but has plenty of bugs to keep a tester busy for hours.
 - [Black Box Puzzles](http://blackboxpuzzles.workroomprds.com/) - Collection of simple puzzles that encourage exploratory testing.
-- [Sunny Meadows Bed & Breakfast](https://automationintesting.online/) - A modern web app with react front end / api backend.
-- [OrangeHRM](https://opensource-demo.orangehrmlive.com/) - Open source HR Demo site with lots of functionality.
-- [Todo List W/Bugs](http://todolist.james.am/#/)
 - [Parabank](https://parabank.parasoft.com/parabank/admin.htm) - Bank test site for exploring SOAP, WSDL, WADL web services
 - [Presta Shop](https://demo.prestashop.com/#/en/front) - E-commerce site for testing.
 - [Polymer Shop](https://shop.polymer-project.org/) - E-commerce site.
@@ -66,7 +62,6 @@ Worthy sites for security testing
 - [Selectors Hub - XPath Practice Page](https://selectorshub.com/xpath-practice-page/)
 - [SAP Demo App Catalogue](https://ui5.sap.com/#/demoapps) - SAP UI5 Demo Apps
 - [Medium Clone Apps](https://codebase.show/projects/realworld) - List of the same app built across many different programming languages and frameworks.
-- [Todo List With Bugs](http://todolist.james.am/) - A simple todo list with bugs to find. [github repo](https://github.com/TheJambo/ToDoInterviewTest)
 - [QA Training Simulator](https://bugeater.web.app/) - Useful site to practice testing skills with a list of challenges.
   - [Test Exercises List](https://bugeater.web.app/app/list) - Different types of test exercises including exploratory testing.
 - [BugBug Demo SaaS App](https://demo-saas.bugbug.io/) - A SaaS app designed to practice building automated tests for the most common SaaS testing scenarios.
@@ -91,7 +86,6 @@ Worthy sites for security testing
 - [Practice Software Testing](https://practicesoftwaretesting.com/) - Modern Demo site for checkout experience, Created by [Roy De Kleijn](https://twitter.com/TheWebTester)
   - [Practice Software Testing API Swagger Docs](https://api.practicesoftwaretesting.com/api/documentation)
   - [Twitter Thread with different options](https://twitter.com/TheWebTester/status/1593906285300400128)
-- [BookCart](https://bookcart.azurewebsites.net/) - E-commerce online bookstore which which includes [swagger docs](https://bookcart.azurewebsites.net/swagger/index.html) for API test [github](https://github.com/AnkitSharma-007/bookcart)
 - [Expand testing](https://practice.expandtesting.com/) - Automation Practice Web App for UI and API Testing
 - [Basic Calculator](https://testsheepnz.github.io/BasicCalculator.html) - Calculator that you can easily interact with to exercise test coverage, as there are 9 'builds' that have different bugs? Can your automated tests find them all?
 - [Sauce Demo](https://www.saucedemo.com/) - Online shopping site with pre-configured logins that change system behavior.
@@ -103,52 +97,18 @@ Worthy sites for security testing
 - [NearForm Testing Playground](https://nearform.github.io/testing-playground/)
 - [Accessibility Tool Audit](https://alphagov.github.io/accessibility-tool-audit/test-cases.html#content) - Set of elements used for accessibility tool audit.
 - [The Lab](http://thelab.boozang.com/) - powered by boozang, unique exercises to test your automation skills.
-- [LetCode.in](https://letcode.in/test) - Lots of element examples for E2E test automation practice.
-- [Applitools Demo](https://demo.applitools.com/) - Website for visual testing, it can be compared against the [second version](https://demo.applitools.com/index_v2.html) to find visual bugs.
 - [Lambdatest Playground](https://ecommerce-playground.lambdatest.io) - Robust e-commerce website with a wide-variety of modules to practice test automation skills.
-- [Locator Game](https://testsmith-io.github.io/locator-game/) - A site to help you identify locators for test automation.
-- [Weather Shopper by Qxf2](https://weathershopper.pythonanywhere.com/) [source](https://github.com/qxf2/weather-shopper)
-- [Automation Test Store](https://automationteststore.com/) - E-commerce Store to practice automation skills.
 - [Tricentis Obstacle Course](https://obstaclecourse.tricentis.com/Obstacles) - Set of challenges to practice automation skills. (cert is expired but site still works)
-- [GreenKart](https://rahulshettyacademy.com/seleniumPractise/#/) - resource from rahulshettyacademy.com to practice automation skills.
-- [Hands-On Selenium WebDriver](https://bonigarcia.dev/selenium-webdriver-java/) - Lots of different types of web elements to interact with.
-- [Demo QA](https://demoqa.com/) - Elements, Forms, Widgets, Interactions, and Bookstore Application
-- [Automation Bookstore](https://automationbookstore.dev/) - Responsive web app for practicing automation skills, with search.
-- [GitHub users Search (API backend)](https://gh-users-search.netlify.app/) - GitHub users search with API backend to practice automation skills.
-- [Pulper is a simple CRUD (Create, Read, Update, Delete) application for managing a pulp book and magazine collection](https://thepulper.herokuapp.com/apps/pulp/)
-- [React Shopping Cart](https://react-shopping-cart-67954.firebaseapp.com/) Modern E-commerce Site - Github [repo](https://github.com/jeffersonRibeiro/react-shopping-cart)
-- [Boozang Lab](https://thelab.boozang.com/) - Website to practice test automation skills.
 - [SAP UI5 Demo Apps](https://ui5.sap.com/#/demoapps) - Demo applications built with SAP.
-- [AutomateNow Practice Website](https://practice-automation.com/) - Page with different types of interactions to practice automation.
-- [Iframe Search](https://eviltester.github.io/TestingApp/apps/iframe-search/iframe-search.html) - for Iframe testing.
 - [Automation Camp](https://play2.automationcamp.ir/) - A playground for practicing automation skills.
 
 ## API Testing
 
-- [Restful-Booker](https://restful-booker.herokuapp.com/) - API that emulates booking a room, with authentication and good documentation.
-- [Bill Payment API ](https://gauravkhurana.in/practise-api/) - A collection of APIs to practice API testing by [Gaurav Khurana](https://www.linkedin.com/in/gauravkhuraana/)
 - [API Challenges by Evil Tester](https://apichallenges.eviltester.com) - A collection of APIs, tutorials, exercises and reference guides for practicing API Testing. [Evil Tester](https://www.eviltester.com/)
 - [Go REST](https://gorest.co.in/) - GraphQL and REST API for Testing and Prototyping includes OAuth2 authentication
-- [HTTP and Websocket APIs K6](https://test-api.k6.io/) - API for testing basic and jwt authentication.
-- [Airport Gap](https://airportgap.dev-tester.com/) - Airport Gap is a RESTful API to help you improve your API automation testing skills.
-- [Automation Exercise API List](https://www.automationexercise.com/api_list) - API backend and test case examples to practice automation. Built by [Arjun Thakur](https://www.linkedin.com/in/arjun-thakur-36144b205/).
-- [PlayPI](https://github.com/abhivaikar/PlayPI)- A simple and intuitive playground for restful, graphQL, gRPC and websocket APIs to learn API testing. Need to run it locally.
-- [Swagger Petstore](https://petstore.swagger.io/) - API with Swagger UI front end simulating a pet store.
-- [Req | Res](https://reqres.in/) - A hosted REST-API ready to respond to your AJAX requests.
-- [Rick and Morty API](https://rickandmortyapi.com/graphql) - Graphql API with [Docs](https://rickandmortyapi.com/documentation/#graphql)
 - [Countries GraphQL](https://countries.trevorblades.com/) - Simple Graphql API to interact with country data - [docs](https://github.com/trevorblades/countries)
-- [JSON Placeholder](https://jsonplaceholder.typicode.com/) - API for testing and prototyping.
-- [randomuser.me](https://randomuser.me/) - API that generates random user data.
-- [The Cat API](https://thecatapi.com/) - The Cat API - Cats as a Service.
-- [Pokemon API](https://pokeapi.co/) - Restful API useful for exploring or adding automated checks against.
-- [Marvel API](https://developer.marvel.com/docs) - API with access to Marvel characters and comics, you will need to sign up for an API key.
 - [ServeRest.dev](https://serverest.dev) - REST API that simulates a virtual store in order to serve as material for API testing studies.
-- [FakeRestAPI](https://fakerestapi.azurewebsites.net/index.html)
-- [Chuck Norris API](https://api.chucknorris.io/)
-- [MultiPlayer Space Traders REST API Game](https://spacetraders.io/)
 - [Big List of Public APIs](https://github.com/public-apis/public-apis/blob/master/README.md)
-- [Best Buy API Playground](https://github.com/BestBuy/api-playground) - must run on your local machine.
-- [Open Movie Database API](http://www.omdbapi.com/) - API for movie data.
 
 
 ## Contribute
